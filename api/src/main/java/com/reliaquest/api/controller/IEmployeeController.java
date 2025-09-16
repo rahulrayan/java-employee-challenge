@@ -24,7 +24,7 @@ public interface IEmployeeController<Entity, Input> {
     ResponseEntity<List<Entity>> getAllEmployees();
 
     @GetMapping("/search/{searchString}")
-    ResponseEntity<List<Entity>> getEmployeesByNameSearch(@PathVariable String searchString);
+    ResponseEntity<List> getEmployeesByNameSearch(@PathVariable String searchString);
 
     @GetMapping("/{id}")
     ResponseEntity<Entity> getEmployeeById(@PathVariable String id);
